@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ron Snyder's AI and web work</title>
+<meta name="claude:search" content="A personal portfolio page for Ron Snyder, a retired software developer. It lists his community AI projects, a newsletter site, a technology help practice, and an open-source publishing framework with the sites built on it. Each entry has a short description and a link. A single-column text page in a green-grey palette.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+/* Layout: one left-aligned reading column. Each site is an entry: name, domain in mono, description. */
+:root{--paper:#f4f6f3;--ink:#1c2a27;--muted:#566662;--rule:#cfd8d3;--accent:#2a6549;--tag:#e2eae4;
+  --display:"Source Serif 4",Georgia,"Times New Roman",serif;--body:"IBM Plex Sans","Segoe UI",Helvetica,Arial,sans-serif;--mono:"IBM Plex Mono",Menlo,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#121a18;--ink:#e4ebe7;--muted:#9aaaa4;--rule:#2a3835;--accent:#7fc7a0;--tag:#1d2b27;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#121a18;--ink:#e4ebe7;--muted:#9aaaa4;--rule:#2a3835;--accent:#7fc7a0;--tag:#1d2b27;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--body)}
+main{max-width:44rem;margin:0 auto;padding:3.5rem 1.25rem 4rem}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+p{margin:0}
+a{color:var(--accent);text-underline-offset:.18em}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+.intro h1{font-size:clamp(2.25rem,6vw,3rem);font-weight:600;line-height:1.1;letter-spacing:-.01em}
+.intro .where{font-family:var(--mono);font-size:.875rem;color:var(--muted);margin-top:.6rem}
+.intro .lede{font-size:1.1875rem;line-height:1.55;margin-top:1.5rem;max-width:38rem}
+.intro .lede + .lede{margin-top:.9rem}
+</style>
+<header class="intro">
+  <h1>Ron Snyder</h1>
+  <p class="where">Sun City Hilton Head, South Carolina</p>
+  <p class="lede">I'm a retired software developer. I build AI tools for the community I live in, teach AI to neighbors who are new to it, and maintain an open-source framework for publishing illustrated essays.</p>
+  <p class="lede">Before retiring I spent about 20 years at JSTOR, most of it at JSTOR Labs.</p>
+</header>
+
+<style>
+section{margin-top:3.5rem}
+section > h2{font-size:1.5rem;font-weight:600;padding-bottom:.6rem;border-bottom:1px solid var(--rule)}
+section > .note{color:var(--muted);margin-top:.9rem;max-width:38rem}
+.entries{display:flex;flex-direction:column;gap:2.25rem;margin-top:1.75rem}
+.entry{display:flex;flex-direction:column;gap:.35rem}
+.entry h3{font-size:1.25rem;font-weight:600;line-height:1.25}
+.entry h3 a{color:var(--ink);text-decoration-color:var(--rule)}
+.entry h3 a:hover{color:var(--accent);text-decoration-color:var(--accent)}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .75rem;font-family:var(--mono);font-size:.8125rem;color:var(--muted)}
+.meta a{color:var(--muted)}
+.tag{background:var(--tag);color:var(--ink);padding:.1rem .5rem;border-radius:3px;font-family:var(--body);font-size:.75rem;font-weight:500}
+.entry p{max-width:38rem;margin-top:.3rem}
+.entry p + p{margin-top:.6rem}
+.sub{display:flex;flex-direction:column;gap:1.25rem;margin-top:1rem;padding-left:1.1rem;border-left:2px solid var(--rule)}
+.sub .entry h3{font-size:1.0625rem;font-family:var(--body)}
+.sub .entry p{font-size:1rem}
+</style>
+<section aria-labelledby="community">
+  <h2 id="community">AI in my community</h2>
+  <div class="entries">
+
+    <article class="entry">
+      <h3><a href="https://schh.info/">SCHH Community Guide</a></h3>
+      <div class="meta"><a href="https://schh.info/">schh.info</a></div>
+      <p>An independent guide for residents of Sun City Hilton Head. An AI assistant answers every question residents ask, on anything from HOA rules to how the association works, and links its answers to the official documents they came from.</p>
+      <p>Many of the questions are requests like "recommend a plumber." The assistant answers those from a directory of local vendors recommended by residents, which people can also browse by category or search.</p>
+      <p>I recently added extensive research on local healthcare providers to the directory. Finding a good primary care doctor, dentist, or specialist is one of the biggest challenges for people who have just moved here.</p>
+      <p>AI does much of the work of building and running the site. The assistant runs on Dify, with several knowledge bases and workflows tuned to different kinds of questions. I run the guide and pay for it myself. The assistant is open to residents only, but the <a href="https://schh.info/about/">About</a> and <a href="https://schh.info/vendors/">Vendors</a> pages are public.</p>
+    </article>
+
+    <article class="entry">
+      <h3><a href="https://schhcc-ai-sig.org/">AI, Plainly</a></h3>
+      <div class="meta"><a href="https://schhcc-ai-sig.org/">schhcc-ai-sig.org</a></div>
+      <p>The newsletter and resource site of the Sun City Hilton Head Computer Club's AI Special Interest Group, which I chair. It carries plain-English AI news, scam alerts, and hands-on tips, along with longer Deep Dive articles, handouts, and presentations.</p>
+      <p>I also develop and teach the club's AI classes.</p>
+    </article>
+
+    <article class="entry">
+      <h3><a href="https://techwithron.com/">Tech with Ron</a></h3>
+      <div class="meta"><a href="https://techwithron.com/">techwithron.com</a></div>
+      <p>My in-home technology help practice, serving Sun City Hilton Head and nearby Bluffton communities. I help people with Apple devices, home networks, photo scanning and archiving, backups, simple websites, and AI tools.</p>
+    </article>
+
+  </div>
+</section>
+
+<section aria-labelledby="publishing">
+  <h2 id="publishing">Publishing framework and sites</h2>
+  <p class="note">Much of the development and maintenance work on these is now AI-assisted.</p>
+  <div class="entries">
+
+    <article class="entry">
+      <h3><a href="https://entreluma.org/">Entreluma</a></h3>
+      <div class="meta"><a href="https://entreluma.org/">entreluma.org</a></div>
+      <p>A free, open-source framework I developed and maintain for building interactive stories. Authors write in Markdown and add zoomable images, maps, and video with a single tag. Sites publish as static pages, so there is no database or server to look after.</p>
+      <div class="sub">
+        <article class="entry">
+          <h3><a href="https://editor.entreluma.org/">Entreluma Editor</a></h3>
+          <div class="meta"><a href="https://editor.entreluma.org/">editor.entreluma.org</a></div>
+          <p>An optional editor with a live preview for writing Entreluma essays.</p>
+        </article>
+        <article class="entry">
+          <h3><a href="https://search.entreluma.org/">Entreluma Search</a></h3>
+          <div class="meta"><a href="https://search.entreluma.org/">search.entreluma.org</a></div>
+          <p>A discovery tool for finding openly licensed images and collections connected to a person, place, or idea. It draws on Wikidata, Wikimedia Commons, and other open sources.</p>
+        </article>
+      </div>
+    </article>
+
+    <article class="entry">
+      <h3><a href="https://lab.plant-humanities.org/">Plant Humanities Lab</a></h3>
+      <div class="meta"><a href="https://lab.plant-humanities.org/">lab.plant-humanities.org</a><span class="tag">Built with Entreluma</span></div>
+      <p>The Dumbarton Oaks site for essays on plants in human culture, covering food, medicine, trade, empire, and art. I worked on the Plant Humanities Lab with Dumbarton Oaks for four years while at JSTOR Labs, and I still maintain the site.</p>
+    </article>
+
+    <article class="entry">
+      <h3><a href="https://kent-maps.online/">Kent Maps Online</a></h3>
+      <div class="meta"><a href="https://kent-maps.online/">kent-maps.online</a><span class="tag">Built with Entreluma</span></div>
+      <p>Map-based essays on the history, landscapes, and literature of Kent, England, from Canterbury Christ Church University. I maintain the site.</p>
+    </article>
+
+  </div>
+</section>
+
+<style>
+footer{margin-top:4rem;padding-top:1.25rem;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;font-size:.9375rem;color:var(--muted)}
+footer .addr{font-family:var(--mono);font-size:.875rem}
+</style>
+<footer>
+  <span>Ron Snyder</span>
+  <span>Contact: <a class="addr" href="mailto:ron@snyderjr.com">ron@snyderjr.com</a></span>
+</footer>
+
+</main>
+</body>
+</html>
